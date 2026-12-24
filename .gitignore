@@ -1,0 +1,9 @@
+# Ham ve kişisel verileri yükleme
+data/raw/
+
+
+# Python ortamı ve geçici dosyalar
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
